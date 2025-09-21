@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background:url('https://wallpaperaccess.com/full/834279.jpg');
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #ffffff71;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+  width: 340px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  text-align: left;
+  font-weight: bold;
+  color: #444;
+}
+
+.gender {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+.gender label {
+  font-weight: normal;
+  color: #333;
+}
+
+input[type="number"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 12px;
+  background: #023a6a;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #810705;
+}
+
+.result {
+  margin-top: 20px;
+}
+
+#bmi-value {
+  color: #222;
+}
+
+#bmi-category {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#gender-output, 
+#age-output {
+  margin-top: 5px;
+  font-size: 16px;
+  color: #555;
+}
